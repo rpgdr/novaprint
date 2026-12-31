@@ -1,0 +1,31 @@
+/* ============================================================
+   simple-home.css  —  ساده‌سازی صفحه خانه
+   این فایل آخر از همه بارگذاری می‌شود و فقط روی index.html اثر دارد.
+   هدف (اصل HCI «طراحی مینیمال»): یک تصویر ثابت، بدون حرکت دائمی،
+   تا توجه کاربر روی متن و دو دکمه اصلی بماند.
+   ============================================================ */
+
+/* 1) بخش بالایی صفحه: ارتفاع معمولی به‌جای تمام‌صفحه */
+body:not(.np-pages) .hero { min-height: 0; background: none; }
+
+/* 2) تصویر ثابت: یک قاب ساده با گوشه گرد؛ بدون ماسک، چرخش یا شناور بودن */
+.hero-photo {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin-inline: auto;
+  border-radius: 24px;
+  border: 1px solid var(--np-border);
+  box-shadow: 0 18px 40px -20px rgba(0, 0, 0, .55);
+}
+
+/* 3) هیچ انیمیشن تکرارشونده‌ای در صفحه خانه اجرا نمی‌شود */
+body:not(.np-pages) *,
+body:not(.np-pages) *::before,
+body:not(.np-pages) *::after { animation: none !important; }
+
+/* 4) کارت‌ها هنگام اشاره ماوس بالا نمی‌پرند؛ فقط رنگ حاشیه عوض می‌شود */
+body:not(.np-pages) .cat-card:hover,
+body:not(.np-pages) .product-card:hover,
+body:not(.np-pages) .np-home-links a:hover { transform: none; }

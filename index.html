@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>نواپرینت | فروشگاه محصولات و سفارش چاپ سه‌بعدی</title>
+  <meta name="description" content="نواپرینت؛ فروشگاه محصولات آماده چاپ سه‌بعدی و ثبت سفارش ساخت اختصاصی قطعه و طرح." />
+
+  <!-- Bootstrap 5 (local copies; RTL/LTR file is swapped by main.js) -->
+  <link id="bootstrap-css" rel="stylesheet" href="assets/vendor/bootstrap.rtl.min.css" />
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="assets/css/style.css" /><link rel="stylesheet" href="assets/css/colorful.css" />
+<link rel="stylesheet" href="assets/css/theme.css" />
+<link rel="stylesheet" href="assets/css/contrast-fix.css" />
+<link rel="stylesheet" href="assets/css/simple-home.css" />
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+<script src="assets/js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">رفتن به محتوای اصلی</a>
+
+  <!-- ================= HEADER (shared by all pages) ================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="Main navigation">
+      <div class="container-xl header-inner">
+        <a class="brand" href="index.html" aria-label="NovaPrint">
+          <span class="brand-mark" aria-hidden="true"><i class="bi bi-box"></i></span>
+          <span class="brand-text" data-i18n="brand.name">نواپرینت</span>
+        </a>
+
+        <div class="header-actions-mobile d-lg-none">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="تغییر تم" title="Dark / Light mode"><i class="bi bi-sun" aria-hidden="true"></i></button>
+          <button class="icon-btn cart-trigger" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" data-i18n-aria="header.cart" aria-label="سبد خرید">
+            <i class="bi bi-bag"></i><span class="cart-badge" data-cart-count>0</span>
+          </button>
+          <button class="icon-btn" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" data-i18n-aria="header.menu" aria-label="منو">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav main-menu">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="products.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <i class="bi bi-grid-3x3-gap"></i><span data-i18n="nav.products">محصولات</span>
+              </a>
+              <ul class="dropdown-menu glass-menu">
+                <li><a class="dropdown-item" href="products.html" data-i18n="nav.allProducts">همه محصولات</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="products.html?category=figurines" data-i18n="cat.figurines.title">فیگور و کلکسیونی</a></li>
+                <li><a class="dropdown-item" href="products.html?category=decor" data-i18n="cat.decor.title">محصولات دکوری</a></li>
+                <li><a class="dropdown-item" href="products.html?category=gaming" data-i18n="cat.gaming.title">لوازم گیمینگ</a></li>
+                <li><a class="dropdown-item" href="products.html?category=industrial" data-i18n="cat.industrial.title">قطعات صنعتی</a></li>
+              </ul>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="custom-order.html"><i class="bi bi-magic"></i><span data-i18n="nav.custom">سفارش اختصاصی</span></a>
+            </li>
+          </ul>
+
+          <form class="header-search" role="search" id="searchForm">
+            <i class="bi bi-search search-icon" aria-hidden="true"></i>
+            <input type="search" id="searchInput" class="form-control" autocomplete="off"
+                   data-i18n-placeholder="header.searchPlaceholder" placeholder="جستجوی محصولات…"
+                   data-i18n-aria="header.searchLabel" aria-label="جستجوی محصولات" />
+            <kbd class="search-kbd d-none d-xl-inline" aria-hidden="true">/</kbd>
+          </form>
+
+          <div class="header-actions">
+            <button class="btn btn-ghost" type="button" id="authBtn" data-bs-toggle="modal" data-bs-target="#authModal">
+              <i class="bi bi-person"></i><span id="authLabel" data-i18n="header.login">ورود / ثبت‌نام</span>
+            </button>
+            <button class="icon-btn cart-trigger d-none d-lg-inline-flex" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" data-i18n-aria="header.cart" aria-label="سبد خرید">
+              <i class="bi bi-bag"></i><span class="cart-badge" data-cart-count>0</span>
+            </button>
+            <button type="button" class="theme-toggle" data-theme-toggle aria-label="تغییر تم" title="Dark / Light mode"><i class="bi bi-sun" aria-hidden="true"></i></button>
+            <div class="lang-switch" role="group" data-i18n-aria="header.language" aria-label="زبان">
+              <button type="button" class="lang-btn" data-lang="fa" aria-pressed="true">FA</button>
+              <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="container-xl">
+        <div class="row align-items-center gx-lg-5 gy-5">
+          <div class="col-lg-6 hero-copy">
+            <span class="eyebrow"><span data-i18n="hero.eyebrow">چاپ سه‌بعدی با دقت ۰٫۰۵ میلی‌متر</span></span>
+            <h1 class="hero-title" data-i18n="hero.title">دنیای خلاقیت با <span class="text-gradient">چاپ سه‌بعدی</span></h1>
+            <p class="hero-lead" data-i18n="hero.lead">از فیگورهای کلکسیونی تا قطعات صنعتی دقیق؛ محصولات آماده را انتخاب کنید یا ایده و طرح خودتان را برای ساخت اختصاصی بفرستید.</p>
+            <div class="hero-ctas">
+              <a href="products.html" class="btn btn-neon btn-lg" data-filter-category="all">
+                <i class="bi bi-grid"></i><span data-i18n="hero.ctaProducts">مشاهده محصولات</span>
+              </a>
+              <a href="custom-order.html" class="btn btn-glass btn-lg">
+                <i class="bi bi-upload"></i><span data-i18n="hero.ctaCustom">ثبت سفارش اختصاصی</span>
+              </a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong data-i18n="hero.stat1Value">+۱۲۰۰</strong><span data-i18n="hero.stat1Label">سفارش موفق</span></li>
+              <li><strong data-i18n="hero.stat2Value">۴۸ ساعت</strong><span data-i18n="hero.stat2Label">میانگین زمان ساخت</span></li>
+              <li><strong data-i18n="hero.stat3Value">۱۵+</strong><span data-i18n="hero.stat3Label">نوع متریال</span></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-6">
+            <!-- Simple, static hero picture (no animation) -->
+            <img src="assets/img/hero-simple.jpg" class="hero-photo" width="1200" height="900"
+                 alt="چاپگر سه‌بعدی در حال ساخت یک گلدان بنفش" data-i18n-alt="hero.imgAlt" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="np-home-links container-xl"><a href="account.html"><i class="bi bi-person-circle"></i> <span data-i18n="np.account">پیگیری سفارش‌ها</span></a><a href="admin.html"><i class="bi bi-sliders"></i> <span data-i18n="np.admin">پنل مدیریت آزمایشی</span></a><a href="products.html"><i class="bi bi-shop"></i> <span data-i18n="np.shop">همه محصولات</span></a></div>
+
+    <!-- ================= CATEGORIES ================= -->
+    <section class="section" id="categories" aria-labelledby="catTitle">
+      <div class="container-xl">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="cat.kicker">دسته‌بندی‌ها</span>
+          <h2 id="catTitle" class="section-title" data-i18n="cat.title">هر چیزی که تصور کنید</h2>
+        </div>
+        <div class="row g-4" id="categoryGrid"><!-- rendered by main.js --></div>
+      </div>
+    </section>
+
+    <!-- ================= FEATURED PRODUCTS ================= -->
+    <section class="section" id="featured" aria-labelledby="featTitle">
+      <div class="container-xl">
+        <div class="section-head section-head-row reveal">
+          <div>
+            <span class="section-kicker" data-i18n="feat.kicker">پیشنهاد ویژه</span>
+            <h2 id="featTitle" class="section-title" data-i18n="feat.title">محصولات منتخب</h2>
+          </div>
+          <div class="filter-pills" id="filterPills" role="tablist" data-i18n-aria="feat.filterLabel" aria-label="فیلتر دسته‌بندی"><!-- rendered --></div>
+        </div>
+        <p class="search-status" id="searchStatus" aria-live="polite"></p>
+        <div class="row g-4" id="productGrid"><!-- rendered by main.js --></div>
+        <div class="empty-state d-none" id="emptyState">
+          <i class="bi bi-search"></i>
+          <p data-i18n="feat.empty">محصولی با این مشخصات پیدا نشد.</p>
+          <button type="button" class="btn btn-glass" id="clearSearch" data-i18n="feat.clear">نمایش همه محصولات</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CUSTOM PRINTING ================= -->
+    <section class="section" id="custom" aria-labelledby="customTitle">
+      <div class="container-xl">
+        <div class="custom-panel reveal">
+          <div class="row">
+            <div class="col-lg-9">
+              <span class="section-kicker" data-i18n="custom.kicker">ساخت اختصاصی</span>
+              <h2 id="customTitle" class="section-title" data-i18n="custom.title">ایده‌ی شما، ساخت ما</h2>
+              <p class="section-lead" data-i18n="custom.lead">کافی است عکس قطعه، فایل طراحی یا مشخصات و ابعاد آن را بفرستید. کارشناسان ما بررسی می‌کنند، قیمت و زمان ساخت را اعلام می‌کنند و قطعه‌ی شما را با متریال مناسب چاپ می‌کنند.</p>
+              <ol class="steps">
+                <li><span class="step-icon"><i class="bi bi-cloud-arrow-up"></i></span><div><h3 data-i18n="custom.s1t">ارسال عکس یا مشخصات</h3><p data-i18n="custom.s1d">تصویر، فایل STL یا ابعاد قطعه را بارگذاری کنید.</p></div></li>
+                <li><span class="step-icon"><i class="bi bi-calculator"></i></span><div><h3 data-i18n="custom.s2t">بررسی و اعلام قیمت</h3><p data-i18n="custom.s2d">در کمتر از ۲۴ ساعت پیش‌فاکتور دریافت می‌کنید.</p></div></li>
+                <li><span class="step-icon"><i class="bi bi-printer"></i></span><div><h3 data-i18n="custom.s3t">چاپ و ارسال</h3><p data-i18n="custom.s3d">قطعه با کنترل کیفیت ساخته و به دستتان می‌رسد.</p></div></li>
+              </ol>
+              <a href="custom-order.html" class="btn btn-neon btn-lg" data-page="customOrder">
+                <i class="bi bi-send"></i><span data-i18n="custom.cta">ثبت درخواست ساخت</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container-xl">
+      <div class="row gx-lg-5 gy-5">
+        <div class="col-lg-4">
+          <a class="brand mb-3" href="index.html"><span class="brand-mark"><i class="bi bi-box"></i></span><span class="brand-text" data-i18n="brand.name">نواپرینت</span></a>
+          <p class="footer-text" data-i18n="footer.about">نواپرینت فروشگاه آنلاین محصولات چاپ سه‌بعدی و مرکز ساخت قطعات اختصاصی است؛ با تمرکز بر کیفیت، دقت و تحویل سریع.</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" aria-label="Telegram"><i class="bi bi-telegram"></i></a>
+            <a href="#" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-title" data-i18n="footer.shop">فروشگاه</h3>
+          <ul class="footer-links">
+            <li><a href="products.html" data-i18n="nav.allProducts">همه محصولات</a></li>
+            <li><a href="products.html?category=figurines" data-i18n="cat.figurines.title">فیگور و کلکسیونی</a></li>
+            <li><a href="products.html?category=decor" data-i18n="cat.decor.title">محصولات دکوری</a></li>
+            <li><a href="products.html?category=gaming" data-i18n="cat.gaming.title">لوازم گیمینگ</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-lg-2">
+          <h3 class="footer-title" data-i18n="footer.services">خدمات</h3>
+          <ul class="footer-links">
+            <li><a href="custom-order.html" data-i18n="nav.custom">سفارش اختصاصی</a></li>
+            <li><a href="products.html?category=industrial" data-i18n="cat.industrial.title">قطعات صنعتی</a></li>
+            <li><a href="#home" data-i18n="footer.home">صفحه اصلی</a></li>
+            <li><a href="#" data-bs-toggle="modal" data-bs-target="#authModal" data-i18n="header.login">ورود / ثبت‌نام</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-4">
+          <h3 class="footer-title" data-i18n="footer.contact">تماس با ما</h3>
+          <ul class="contact-list">
+            <li><i class="bi bi-geo-alt"></i><span data-i18n="footer.address">تهران، خیابان نمونه، پلاک ۰۰</span></li>
+            <li><i class="bi bi-telephone"></i><span dir="ltr">021-0000-0000</span></li>
+            <li><i class="bi bi-envelope"></i><span dir="ltr">info@novaprint.example</span></li>
+            <li><i class="bi bi-clock"></i><span data-i18n="footer.hours">شنبه تا پنجشنبه، ۹ تا ۱۸</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span data-i18n="footer.copy">© ۱۴۰۵ نواپرینت. همه حقوق محفوظ است.</span>
+        <span data-i18n="footer.note">پروژه درس تعامل انسان و کامپیوتر</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= PRODUCT QUICK VIEW (until product.html exists) ================= -->
+  <div class="modal fade" id="productModal" tabindex="-1" aria-labelledby="productModalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content glass-modal">
+        <button type="button" class="btn-close btn-close-white modal-x" data-bs-dismiss="modal" data-i18n-aria="common.close" aria-label="بستن"></button>
+        <div class="row g-0">
+          <div class="col-md-6"><img id="pmImg" src="" alt="" class="pm-img" /></div>
+          <div class="col-md-6 p-4 p-lg-5 d-flex flex-column">
+            <span class="product-cat" id="pmCat"></span>
+            <h2 class="pm-title" id="productModalTitle"></h2>
+            <p class="pm-desc" id="pmDesc"></p>
+            <ul class="pm-meta" id="pmMeta"></ul>
+            <div class="pm-price" id="pmPrice"></div>
+            <button type="button" class="btn btn-neon w-100 mt-auto" id="pmAdd"><i class="bi bi-bag-plus"></i><span data-i18n="product.addToCart">افزودن به سبد خرید</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= AUTH MODAL ================= -->
+  <div class="modal fade" id="authModal" tabindex="-1" aria-labelledby="authTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content glass-modal p-4">
+        <button type="button" class="btn-close btn-close-white modal-x" data-bs-dismiss="modal" data-i18n-aria="common.close" aria-label="بستن"></button>
+        <div id="authSignedOut">
+          <h2 id="authTitle" class="pm-title mb-1" data-i18n="auth.title">به نواپرینت خوش آمدید</h2>
+          <p class="text-muted-soft mb-4" data-i18n="auth.subtitle">برای پیگیری سفارش‌ها وارد شوید یا حساب بسازید.</p>
+          <div class="seg-tabs" role="tablist">
+            <button type="button" class="seg active" data-auth-tab="login" role="tab" aria-selected="true" data-i18n="auth.loginTab">ورود</button>
+            <button type="button" class="seg" data-auth-tab="register" role="tab" aria-selected="false" data-i18n="auth.registerTab">ثبت‌نام</button>
+          </div>
+          <form id="authForm" novalidate>
+            <div class="mb-3 d-none" id="nameField">
+              <label class="form-label" for="authName" data-i18n="auth.name">نام و نام خانوادگی</label>
+              <input class="form-control glass-input" id="authName" type="text" autocomplete="name" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="authEmail" data-i18n="auth.email">ایمیل</label>
+              <input class="form-control glass-input" id="authEmail" type="email" autocomplete="username" required dir="ltr" />
+            </div>
+            <div class="mb-3">
+              <label class="form-label" for="authPass" data-i18n="auth.password">رمز عبور</label>
+              <input class="form-control glass-input" id="authPass" type="password" autocomplete="current-password" required minlength="8" dir="ltr" />
+            </div>
+            <p class="form-error" id="authError" role="alert"></p>
+            <button type="submit" class="btn btn-neon w-100" id="authSubmit" data-i18n="auth.loginBtn">ورود</button>
+          </form>
+        </div>
+        <div id="authSignedIn" class="d-none text-center">
+          <div class="avatar-glow"><i class="bi bi-person-check"></i></div>
+          <h2 class="pm-title"><span data-i18n="auth.hello">سلام</span> <span id="authUserName"></span></h2>
+          <p class="text-muted-soft" data-i18n="auth.signedInNote">شما وارد حساب کاربری شده‌اید.</p>
+          <button type="button" class="btn btn-glass w-100" id="logoutBtn" data-i18n="auth.logout">خروج از حساب</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= CART DRAWER ================= -->
+  <div class="offcanvas offcanvas-end glass-drawer" tabindex="-1" id="cartDrawer" aria-labelledby="cartTitle">
+    <div class="offcanvas-header">
+      <h2 class="offcanvas-title" id="cartTitle"><i class="bi bi-bag"></i> <span data-i18n="cart.title">سبد خرید</span></h2>
+      <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-i18n-aria="common.close" aria-label="بستن"></button>
+    </div>
+    <div class="offcanvas-body d-flex flex-column">
+      <ul class="cart-list" id="cartList"></ul>
+      <div class="cart-empty" id="cartEmpty"><i class="bi bi-bag-x"></i><p data-i18n="cart.empty">سبد خرید شما خالی است.</p></div>
+      <div class="cart-footer mt-auto" id="cartFooter">
+        <div class="d-flex justify-content-between mb-3"><span data-i18n="cart.total">جمع کل</span><strong id="cartTotal"></strong></div>
+        <a href="cart.html" class="btn btn-neon w-100" data-page="cart"><span data-i18n="cart.checkout">مشاهده سبد و ادامه خرید</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3">
+    <div id="appToast" class="toast glass-toast" role="status" aria-live="polite" aria-atomic="true" data-bs-delay="2600">
+      <div class="toast-body d-flex align-items-center gap-2"><i class="bi bi-check2-circle text-cyan"></i><span id="toastMsg"></span></div>
+    </div>
+  </div>
+
+  <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/data.js"></script><script src="assets/js/store.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

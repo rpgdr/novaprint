@@ -1,0 +1,59 @@
+/* NovaPrint — WCAG-minded contrast fixes across light/dark themes.
+   Loaded last, so it corrects legacy fixed dark-theme text colors. */
+html[data-theme="light"] { color-scheme:light; --np-text:#25213f; --np-muted:#5d5575; --np-dim:#665d81; }
+html[data-theme="dark"] { color-scheme:dark; }
+/* Shared interactive elements */
+html[data-theme="light"] body:not(.np-pages) :is(.main-menu .nav-link:hover,.main-menu .nav-link:focus-visible,.main-menu .nav-link.show,.btn-glass:hover,.btn-glass:focus-visible){color:#28213e;background:#e8ddfa;border-color:#c5afe6}
+html[data-theme="light"] body:not(.np-pages) :is(.hero-stats strong,.product-name,.product-price,.footer-title,.steps h3,.section-lead,.search-status,.product-card h3,.product-card h4){color:#28213f}
+html[data-theme="light"] body:not(.np-pages) :is(.hero-stats span,.product-cat,.cat-desc,.cat-foot,.steps p,.empty-state,.footer-text,.footer-links a,.footer-bottom){color:#58516f}
+html[data-theme="light"] body:not(.np-pages) :is(.section-kicker,.cat-go){color:#5540a1}
+html[data-theme="light"] body:not(.np-pages) :is(.hero .eyebrow,.glass-chip){color:#30274f}
+html[data-theme="light"] body:not(.np-pages) .glass-chip{background:#ffffffdf;border:1px solid #d5c5ec}
+html[data-theme="light"] body:not(.np-pages) .glass-chip i{color:#5142b4}
+html[data-theme="light"] body:not(.np-pages) .product-card{background:#fff;border-color:#ded2ec}
+html[data-theme="light"] body:not(.np-pages) .product-name a{color:#28213f}
+html[data-theme="light"] body:not(.np-pages) .product-cat{color:#6047a8}
+html[data-theme="light"] body:not(.np-pages) .product-media{background:#f3effb}
+html[data-theme="light"] body:not(.np-pages) .product-price{color:#34205b}
+html[data-theme="light"] body:not(.np-pages) .search-status{color:#49405d}
+html[data-theme="light"] body:not(.np-pages) .header-search .form-control:focus{background:#fff;color:#25213f}
+html[data-theme="light"] body:not(.np-pages) :is(.header-search .form-control::placeholder,.glass-input::placeholder){color:#665d7a;opacity:1}
+html[data-theme="light"] body:not(.np-pages) .search-icon{color:#5a5278}
+html[data-theme="light"] body:not(.np-pages) :is(.search-kbd,.form-label){color:#4d4269}
+html[data-theme="light"] body:not(.np-pages) :is(.glass-input,.glass-input:focus){background:#fff;color:#25213f;border-color:#c6b6e0}
+html[data-theme="light"] body:not(.np-pages) :is(.glass-modal,.offcanvas,.modal-content){background:#fff;color:#29213f;border-color:#d8cce9}
+html[data-theme="light"] body:not(.np-pages) :is(.modal-title,.offcanvas-title,.glass-modal h2,.glass-modal h3){color:#29213f}
+html[data-theme="light"] body:not(.np-pages) .btn-close-white{filter:none}
+html[data-theme="light"] body:not(.np-pages) :is(.site-footer,.site-footer p,.site-footer small,.footer-bottom,.footer-title,.footer-links a){color:#3e355b}
+html[data-theme="light"] body:not(.np-pages) .site-footer{background:linear-gradient(180deg,#f6f0ff,#eae3f8);border-top:1px solid #d7c8e9}
+html[data-theme="light"] body:not(.np-pages) .footer-links a:hover{color:#4b31a5}
+/* Category imagery has dark overlays: its white titles must remain white. */
+html[data-theme="light"] body:not(.np-pages) :is(.cat-card .cat-title,.cat-card .cat-desc,.cat-card .cat-foot,.cat-card .cat-go){color:#fff;text-shadow:0 1px 5px #070b21b3}
+html[data-theme="light"] body:not(.np-pages) .cat-card::after{background:linear-gradient(to top,rgba(5,7,15,.88) 6%,rgba(5,7,15,.34) 65%,transparent)}
+/* Custom section uses a light pastel gradient in light mode. */
+html[data-theme="light"] body:not(.np-pages) :is(.custom-panel,.custom-panel h2,.custom-panel h3,.custom-panel p,.custom-panel li,.custom-panel strong,.custom-panel .section-title){color:#29213f}
+html[data-theme="light"] body:not(.np-pages) .custom-panel :is(.text-muted,.text-secondary){color:#53486e!important}
+/* Buttons retaining light text must have a dark enough background. */
+html[data-theme="light"] body:not(.np-pages) :is(.btn-neon,.btn-primary){color:#fff!important;text-shadow:0 1px 2px #29134b44}
+/* Internal pages: explicitly style text/background together. */
+html[data-theme="light"] body.np-pages{background:linear-gradient(120deg,#f9f7ff,#f5faff 50%,#fff8f3);color:#25213f}
+html[data-theme="light"] .np-pages :is(.np-panel,.np-product-card,.np-empty,.np-success){background:#fff;color:#25213f;border-color:#e0d5ec}
+html[data-theme="light"] .np-pages :is(.np-heading h1,.np-heading h2,.np-panel h2,.np-detail-info h1,.np-product-body h3 a,.np-cart-row h3 a,.np-success h1,.np-empty h1,.np-record b,.np-admin-request h3){color:#25213f}
+html[data-theme="light"] .np-pages :is(.np-heading p,.np-detail-info p,.np-admin-request p,.np-subtle,.np-spec dt,.np-cart-row small,.np-product-body small){color:#615777}
+html[data-theme="light"] .np-pages :is(.np-price-row strong,.np-cart-row strong,.np-detail-price){color:#5639ac}
+html[data-theme="light"] .np-pages :is(.np-form input,.np-form select,.np-form textarea,.np-filterbar input,.np-filterbar select,.np-admin-edit input,.np-admin-edit select,.np-admin-edit textarea,.np-qtyinput){background:#fff;color:#29213f;border-color:#c9bddb;color-scheme:light}
+html[data-theme="light"] .np-pages :is(input::placeholder,textarea::placeholder){color:#675d79;opacity:1}
+html[data-theme="light"] .np-pages :is(.np-lang,.np-cart-link,.np-small-btn,.np-secondary,.np-theme-toggle,.np-mobile){color:#3f2b86!important;background:#f0eaff;border-color:#cdbde8}
+html[data-theme="light"] .np-pages :is(.np-lang,.np-cart-link,.np-small-btn,.np-secondary,.np-theme-toggle,.np-mobile):hover{color:#29185f!important;background:#e3d7fb}
+html[data-theme="light"] .np-pages .np-primary{color:#fff!important}
+/* Intentional dark backgrounds require light foreground in BOTH themes. */
+.np-pages .np-info-panel,.np-pages .np-info-panel :is(h1,h2,h3,p,li,strong,small){color:#fff}
+.np-pages .np-footer,.np-pages .np-footer :is(b,p,small,a){color:#f5f0ff}
+.np-pages .np-footer-link:hover{color:#fff}
+.np-pages .np-toast{color:#fff}
+/* Bootstrap's text helpers must use the appropriate foreground in light theme. */
+html[data-theme="light"] body :is(.text-light,.text-white):not(.np-primary):not(.btn-neon){color:inherit!important}
+/* Restore intentionally light lettering inside dark panels or photographic overlays. */
+html[data-theme="light"] body :is(.np-info-panel,.np-footer,.np-toast,.cat-card) :is(.text-light,.text-white){color:#fff!important}
+/* Focus and accessible outline for either theme. */
+:where(a,button,input,select,textarea):focus-visible{outline:3px solid #7764ec;outline-offset:3px}
